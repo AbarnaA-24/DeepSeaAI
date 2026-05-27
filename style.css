@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#07111f;
+  color:white;
+  line-height:1.6;
+}
+
+.hero{
+  height:100vh;
+  background:
+  linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?q=80&w=1400');
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.overlay h1{
+  font-size:4rem;
+  margin-bottom:20px;
+}
+
+.overlay p{
+  font-size:1.2rem;
+  margin-bottom:30px;
+}
+
+.btn{
+  background:#00bcd4;
+  padding:14px 28px;
+  border-radius:30px;
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#0097a7;
+}
+
+.section{
+  padding:80px 10%;
+  text-align:center;
+}
+
+.section h2{
+  font-size:2.5rem;
+  margin-bottom:30px;
+}
+
+.cards,
+.stats,
+.pipeline{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+  margin-top:40px;
+}
+
+.card,
+.stat-card,
+.step{
+  background:#10243b;
+  padding:30px;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+.card:hover,
+.stat-card:hover,
+.step:hover{
+  transform:translateY(-10px);
+}
+
+.dark{
+  background:#0b1727;
+}
+
+footer{
+  background:black;
+  text-align:center;
+  padding:25px;
+}
+
+@media(max-width:768px){
+
+  .overlay h1{
+    font-size:2.5rem;
+  }
+
+}
+/* PARTICLES */
+
+#particles-js{
+  position:fixed;
+  width:100%;
+  height:100%;
+  z-index:-1;
+  top:0;
+  left:0;
+}
+
+/* DNA SECTION */
+
+.dna-section{
+  padding:100px 10%;
+  text-align:center;
+}
+
+.dna-container{
+  margin-top:50px;
+  display:flex;
+  justify-content:center;
+}
+
+.dna-strand{
+  width:8px;
+  height:300px;
+  background:linear-gradient(
+    #00e5ff,
+    #00ff95
+  );
+  position:relative;
+  animation:rotateDNA 4s linear infinite;
+}
+
+.dna-strand::before,
+.dna-strand::after{
+  content:'';
+  position:absolute;
+  width:100px;
+  height:8px;
+  background:#00e5ff;
+  left:-46px;
+}
+
+.dna-strand::before{
+  top:40px;
+}
+
+.dna-strand::after{
+  bottom:40px;
+}
+
+@keyframes rotateDNA{
+  from{
+    transform:rotate(0deg);
+  }
+  to{
+    transform:rotate(360deg);
+  }
+}
+
+/* PREDICTION */
+
+.predict-box{
+  max-width:700px;
+  margin:auto;
+}
+
+textarea{
+  width:100%;
+  height:180px;
+  background:#10243b;
+  border:none;
+  color:white;
+  padding:20px;
+  border-radius:20px;
+  margin-bottom:20px;
+}
+
+button{
+  background:#00bcd4;
+  border:none;
+  padding:15px 30px;
+  border-radius:30px;
+  color:white;
+  cursor:pointer;
+  font-size:1rem;
+}
+
+button:hover{
+  background:#0097a7;
+}
+
+#predictionResult{
+  margin-top:30px;
+  font-size:1.2rem;
+}
+
+/* UPLOAD */
+
+.upload-text{
+  margin-top:20px;
+  opacity:0.8;
+}
+/* DASHBOARD */
+
+.dashboard-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:30px;
+  margin-top:50px;
+}
+
+.dashboard-card{
+  background:#10243b;
+  padding:30px;
+  border-radius:20px;
+  transition:0.3s;
+  text-align:left;
+}
+
+.dashboard-card:hover{
+  transform:translateY(-10px);
+}
+
+.metric{
+  display:flex;
+  justify-content:space-between;
+  margin:20px 0;
+  padding-bottom:10px;
+  border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+/* TREE */
+
+.tree ul{
+  list-style:none;
+  padding-left:20px;
+}
+
+.tree li{
+  margin:15px 0;
+  position:relative;
+}
+
+.tree li::before{
+  content:'';
+  position:absolute;
+  left:-15px;
+  top:12px;
+  width:10px;
+  height:2px;
+  background:#00e5ff;
+}
+
+/* HISTORY */
+
+#historyBox p{
+  margin:15px 0;
+  padding:10px;
+  background:#0b1727;
+  border-radius:10px;
+}
